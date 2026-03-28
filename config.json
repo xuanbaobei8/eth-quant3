@@ -1,0 +1,11 @@
+{
+  "apiKey": "",
+  "secretKey": "",
+  "symbol": "ETHUSDT",
+  "position": "both",
+  "stopLoss": 2.5,
+  "takeProfit": 6,
+  "leverage": 20,
+  "exchange": "binance",
+  "passphrase": "@As361677532"
+}
